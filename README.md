@@ -20,7 +20,7 @@
 
 > [!NOTE]
 > **This is a documentation-only showcase repository — the source code is private.**
-> It contains the project case study, screenshots, and recorded demo only.
+> It contains the project case study and screenshots only.
 > A live walkthrough and source code access are available on request.
 
 ---
@@ -43,7 +43,6 @@
 
 - [Overview](#overview)
 - [Dashboard Tour](#dashboard-tour)
-- [Demo Video](#demo-video)
 - [Key Features](#key-features)
 - [Data Pipeline & Metrics](#data-pipeline--metrics)
 - [Flexible Data Integration](#flexible-data-integration)
@@ -71,27 +70,27 @@ Designed as a reusable analytics solution, it adapts to different industries and
 
 ### Month-Wise Analysis — Executive Overview
 
-![Month-Wise Analysis – full dashboard](10-month-wise-overview.png)
+![Month-Wise Analysis – full dashboard](screenshots/10-month-wise-overview.png)
 
 *Header, animated KPI cards, month filter, and target-comparison gauges (OT%, IF%, OTIF%).*
 
 | KPI Cards | Gauge Detail |
 |-----------|--------------|
-| ![KPI cards](02-kpi-cards.png) | ![Gauge cards](03-gauges.png) |
+| ![KPI cards](screenshots/02-kpi-cards.png) | ![Gauge cards](screenshots/03-gauges.png) |
 
 | Animated KPI Cards | Header |
 |--------------------|--------|
-| ![Animated KPI cards](09-animated-kpi-cards.png) | ![Header and cards](01-header-and-cards.png) |
+| ![Animated KPI cards](screenshots/09-animated-kpi-cards.png) | ![Header and cards](screenshots/01-header-and-cards.png) |
 
 **What it shows:** total orders, on-time orders, in-full orders, and OT&IF orders, with gauge cards comparing actual **OT% / IF% / OTIF%** against business targets.
 
 ### City-Wise Analysis
 
-![City-wise analysis – full dashboard](05-city-analysis.png)
+![City-wise analysis – full dashboard](screenshots/05-city-analysis.png)
 
 *City KPIs (Orders Lines, Fully Filled, LIFR%, Lines Qty, Delivered Qty, VOFR%), orders-by-customer trend, product word cloud, and product funnel.*
 
-![City and category breakdowns](04-city-breakdowns.png)
+![City and category breakdowns](screenshots/04-city-breakdowns.png)
 
 *Orders by city & category, orders by department, and orders-by-customer distribution.*
 
@@ -99,7 +98,7 @@ Designed as a reusable analytics solution, it adapts to different industries and
 
 ### Trend Analysis
 
-![Trend analysis](06-trend-analysis.png)
+![Trend analysis](screenshots/06-trend-analysis.png)
 
 *Day-wise trend over time with a metric selector (OT%, IF%, OTIF%).*
 
@@ -107,7 +106,7 @@ Designed as a reusable analytics solution, it adapts to different industries and
 
 ### Product Analysis
 
-![Product analysis](07-product-analysis.png)
+![Product analysis](screenshots/07-product-analysis.png)
 
 *Searchable product performance table, VOFR vs LIFR scatter, and order-vs-delivery quantity by category.*
 
@@ -115,26 +114,11 @@ Designed as a reusable analytics solution, it adapts to different industries and
 
 ### Delivery Status
 
-![Delivery status](08-delivery-status.png)
+![Delivery status](screenshots/08-delivery-status.png)
 
 *Delivery status by city (sunburst) and category distribution (donut).*
 
 **What it shows:** delivery outcomes sliced by city and product category with a category selector.
-
----
-
-## Demo Video
-
-🎬 **[Watch the full walkthrough](demo-full.mp4)** (31 MB) &nbsp;·&nbsp; ⚡ **[Watch the one-minute cut](demo-one-minute.mp4)** (15 MB)
-
-> Both videos live in this folder — click a filename on GitHub to play it in the browser.
->
-> **Want it inline in the README?** Edit this README on github.com and drag-and-drop `demo-full.mp4` into the editor — GitHub uploads it and inserts an inline video automatically.
->
-> **For a personal website / GitHub Pages**, the local MP4 embeds directly:
-> ```html
-> <video src="demo-full.mp4" controls width="100%"></video>
-> ```
 
 ---
 
@@ -236,7 +220,6 @@ The dashboard is designed as a reusable analytics framework, not a one-off scrip
 ## Documents
 
 - 📄 [Case Study (2-page PDF)](case-study.pdf)
-- 📄 [Summary Sheet (1-page PDF)](summary-sheet.pdf)
 
 ---
 
